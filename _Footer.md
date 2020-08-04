@@ -1,0 +1,1 @@
+copyright ⒸwebDrag0n 2020
